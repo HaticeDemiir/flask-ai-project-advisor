@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:${APP_PORT:-5001}:5001"
+    environment:
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+    volumes:
+      - advisor_pdfs:/app/static/pdfs
+    init: true
+
+volumes:
+  advisor_pdfs:
