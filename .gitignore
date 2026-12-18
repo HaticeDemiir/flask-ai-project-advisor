@@ -23,3 +23,6 @@ venv/
 # uploads & generated
 uploads/
 static/pdfs/
+
+# Safe configuration template
+!.env.example
